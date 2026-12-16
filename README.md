@@ -4,8 +4,8 @@ The Example plugin of [Halogen](https://github.com/halogenhq/halogen) panels.
 
 | Edition | Package |
 |---|---|
-| [Laravel for Rust](rust/README.md) | [`halogen-example`](https://crates.io/crates/halogen-example) |
-| [Laravel for Go](go/README.md) | [`github.com/halogenhq/halogen-example/go`](https://pkg.go.dev/github.com/halogenhq/halogen-example/go) |
+| [Laravel for Rust](rust/README.md) | `halogen-example` |
+| [Laravel for Go](go/README.md) | `github.com/halogenhq/halogen-example/go` |
 
 An edition's README has its installation, its settings and its tests.
 
