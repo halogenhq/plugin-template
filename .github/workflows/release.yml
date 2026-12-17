@@ -37,7 +37,7 @@ jobs:
             echo "::error::rust/Cargo.toml is at $version, and the tag is $TAG."
             exit 1
           fi
-      - run: cargo package --features laravel-rust/database-sqlite
+      - run: cargo package --features database-sqlite
         working-directory: rust
       # The Go module.
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
@@ -73,7 +73,7 @@ jobs:
         uses: rust-lang/crates-io-auth-action@3268eb413133e2960fa4ae0e963ca76380c54cd9 # v1.0.6
         id: auth
       - if: steps.published.outputs.status != '200'
-        run: cargo publish --features laravel-rust/database-sqlite
+        run: cargo publish --features database-sqlite
         working-directory: rust
         env:
           CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
