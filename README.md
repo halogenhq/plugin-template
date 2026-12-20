@@ -2,16 +2,16 @@
 
 The Example plugin of [Halogen](https://github.com/halogenhq/halogen) panels.
 
-| Edition | Package |
+| Language | Package |
 |---|---|
-| [Laravel for Rust](rust/README.md) | `halogen-example` |
-| [Laravel for Go](go/README.md) | `github.com/halogenhq/halogen-example/go` |
+| [Laravel Rust](rust/README.md) | `halogen-example` |
+| [Laravel Go](go/README.md) | `github.com/halogenhq/halogen-example/go` |
 
-An edition's README has its installation, its settings and its tests.
+Each language's README has its installation, its settings and its tests.
 
 ## Frontend
 
-`ui/src` has the plugin's custom elements, plain ES modules that need no bundler, and `ui/resources` the schemas of their props. Both are copied into each edition, which embeds and publishes them:
+`ui/src` has the plugin's custom elements, plain ES modules that need no bundler, and `ui/resources` the schemas of their props. Both are copied into each language's package, which embeds and publishes them:
 
 ```shell
 cd ui
@@ -38,7 +38,7 @@ The `release` workflow publishes nothing unless `CHANGELOG.md` has a section of 
 Report a vulnerability privately through the repository's security advisories, not in an issue. Once a release fixes it, the maintainers publish it in:
 
 - Halogen's [plugin directory](https://github.com/halogenhq/plugins), through a pull request that adds it to `advisories.toml`, or an issue. `halogen:doctor --advisories` then warns the applications on an affected version.
-- The database that the edition's tools read: [RustSec's](https://github.com/rustsec/advisory-db) for a crate, once it meets [the lower bounds of use](https://github.com/rustsec/advisory-db/blob/main/CONTRIBUTING.md), and [Go's](https://go.dev/doc/security/vuln/) for a module, through an [issue](https://github.com/golang/vulndb/issues/new/choose).
+- The database that the language's tools read: [RustSec's](https://github.com/rustsec/advisory-db) for a crate, once it meets [the lower bounds of use](https://github.com/rustsec/advisory-db/blob/main/CONTRIBUTING.md), and [Go's](https://go.dev/doc/security/vuln/) for a module, through an [issue](https://github.com/golang/vulndb/issues/new/choose).
 
 ## License
 
