@@ -19,13 +19,13 @@ include = ["/src", "/dist", "/database", "/build.rs", "/resources", "/README.md"
 database-sqlite = ["laravel-rust/database-sqlite"]
 
 [dependencies]
-halogen = { version = "0.5.0", default-features = false }
+halogen = { version = "0.5.1", default-features = false }
 laravel-rust = { version = "0.4.0", default-features = false }
 serde = { version = "1", features = ["derive"] }
 
 [dev-dependencies]
-halogen = { version = "0.5.0", default-features = false, features = ["contract-checks"] }
-halogen-react = "0.5.0"
+halogen = { version = "0.5.1", default-features = false, features = ["contract-checks"] }
+halogen-react = "0.5.1"
 # The drivers of the tests, which run on SQLite, or on the database that `DATABASE_URL` names.
 laravel-rust = { version = "0.4.0", default-features = false, features = ["database-sqlite", "database-postgres", "database-mysql"] }
 
@@ -36,7 +36,7 @@ features = ["database-sqlite"]
 [package.metadata.cargo-machete.renamed]
 laravel-rust = "laravel"
 
-# Halogen 0.5.0 builds from its release commit until crates.io has it.
+# Halogen 0.5.1 builds from its release commit until crates.io has it.
 [patch.crates-io]
-halogen = { git = "https://github.com/halogenhq/halogen", rev = "7f15b6ed2e3ac07d0d51dc7a948c8b58cec04fef" }
-halogen-react = { git = "https://github.com/halogenhq/halogen", rev = "7f15b6ed2e3ac07d0d51dc7a948c8b58cec04fef" }
+halogen = { git = "https://github.com/halogenhq/halogen", rev = "50de3f82ddbedc724966cfb3cd198c4b2b593bb2" }
+halogen-react = { git = "https://github.com/halogenhq/halogen", rev = "50de3f82ddbedc724966cfb3cd198c4b2b593bb2" }
