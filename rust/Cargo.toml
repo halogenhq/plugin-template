@@ -35,8 +35,3 @@ features = ["database-sqlite"]
 # laravel-rust's library is `laravel`, by which cargo-machete finds it used.
 [package.metadata.cargo-machete.renamed]
 laravel-rust = "laravel"
-
-# Halogen 0.5.1 builds from its release commit until crates.io has it.
-[patch.crates-io]
-halogen = { git = "https://github.com/halogenhq/halogen", rev = "50de3f82ddbedc724966cfb3cd198c4b2b593bb2" }
-halogen-react = { git = "https://github.com/halogenhq/halogen", rev = "50de3f82ddbedc724966cfb3cd198c4b2b593bb2" }
