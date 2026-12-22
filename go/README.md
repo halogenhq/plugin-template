@@ -33,7 +33,7 @@ The plugin's tables come from its migrations in `go/migrations`, which `Install`
 
 | github.com/halogenhq/halogen-example/go | halogenhq.dev/halogen |
 |---|---|
-| v0.1.0 | v0.0.0-20261216213021-4bf327af4907 |
+| v0.1.0 | v0.6.0 |
 
 `go list -m halogenhq.dev/halogen` prints the version that a release was built and tested on. The `compatibility` workflow runs the [plugin directory](https://github.com/halogenhq/plugins)'s check on it, and on each later Halogen release that is compatible with it.
 

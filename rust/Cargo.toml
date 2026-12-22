@@ -19,15 +19,15 @@ include = ["/src", "/dist", "/database", "/build.rs", "/resources", "/README.md"
 database-sqlite = ["laravel-rust/database-sqlite"]
 
 [dependencies]
-halogen = { version = "0.5.1", default-features = false }
-laravel-rust = { version = "0.4.0", default-features = false }
+halogen = { version = "0.6.0", default-features = false }
+laravel-rust = { version = "0.5.0", default-features = false }
 serde = { version = "1", features = ["derive"] }
 
 [dev-dependencies]
-halogen = { version = "0.5.1", default-features = false, features = ["contract-checks"] }
-halogen-react = "0.5.1"
+halogen = { version = "0.6.0", default-features = false, features = ["contract-checks"] }
+halogen-react = "0.6.0"
 # The drivers of the tests, which run on SQLite, or on the database that `DATABASE_URL` names.
-laravel-rust = { version = "0.4.0", default-features = false, features = ["database-sqlite", "database-postgres", "database-mysql"] }
+laravel-rust = { version = "0.5.0", default-features = false, features = ["database-sqlite", "database-postgres", "database-mysql"] }
 
 [package.metadata.docs.rs]
 features = ["database-sqlite"]
