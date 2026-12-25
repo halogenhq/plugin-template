@@ -55,5 +55,5 @@ The `release` workflow publishes the crate and tags the Go module `go/v1.2.3`. I
 
 crates.io can only trust a workflow for a crate that exists. So publish the first version yourself, before you push its tag:
 
-1. Run `cargo publish` in `rust/` with an API token.
+1. Run `cargo publish --locked --features database-sqlite` in `rust/` with an API token.
 2. In the crate's settings on crates.io, add a trusted publisher with your repository, the workflow `release.yml` and the environment `release`.
