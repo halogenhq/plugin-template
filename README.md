@@ -1,45 +1,48 @@
-# halogen-example
+# Halogen plugin template
 
-The Example plugin of [Halogen](https://github.com/halogenhq/halogen) panels.
+This is what `make:halogen-plugin` writes: a complete plugin for [Halogen](https://halogenhq.dev), with its code, its tests and its workflows for GitHub. Read it to see how a plugin is laid out.
 
-| Language | Package |
+## Start your own plugin
+
+Run the command in your application instead of copying this repository. It uses your plugin's name everywhere.
+
+Laravel PHP:
+
+```shell
+php artisan make:halogen-plugin LinkChecker --package --element --vendor acme --repository https://github.com/acme/acme-halogen-link-checker
+```
+
+Laravel Rust:
+
+```shell
+laravel make:halogen-plugin LinkChecker --crate --element --repository https://github.com/acme/halogen-link-checker
+```
+
+Laravel Go:
+
+```shell
+laravel make:halogen-plugin LinkChecker --module --element --repository https://github.com/acme/halogen-link-checker
+```
+
+It writes the plugin under `packages/`. Add `--migration` if your plugin has a table.
+
+Publishing a plugin takes you from there to the first release, in [Rust](https://halogenhq.dev/rust/docs/0.x/plugins/publish-a-plugin) and in [Go](https://halogenhq.dev/go/docs/0.x/plugins/publish-a-plugin).
+
+## What is in it
+
+| Path | Contents |
 |---|---|
-| [Laravel Rust](rust/README.md) | `halogen-example` |
-| [Laravel Go](go/README.md) | `github.com/halogenhq/halogen-example/go` |
+| [`rust/`](rust/README.md) | The crate, `halogen-example` |
+| [`go/`](go/README.md) | The Go module, `github.com/halogenhq/halogen-example/go` |
+| `ui/` | The custom element and the schema of its props, which the build copies into each package |
+| `.github/workflows/` | The tests, the [plugin directory](https://github.com/halogenhq/plugins)'s check and the release |
 
-Each language's README has its installation, its settings and its tests.
+[CONTRIBUTING.md](CONTRIBUTING.md) has the commands to test, build and release.
 
-## Frontend
+## Help
 
-`ui/src` has the plugin's custom elements, plain ES modules that need no bundler, and `ui/resources` the schemas of their props. Both are copied into each language's package, which embeds and publishes them:
-
-```shell
-cd ui
-npm install
-npm test
-npm run build
-```
-
-`npm test` checks the elements against the element contract with `@halogenhq/conformance`, and `npm run build` makes the copies. Commit them, since CI compares them with `ui`.
-
-## Releases
-
-Every package has the plugin's version, and one tag releases them all:
-
-```shell
-git tag v0.1.0
-git push origin v0.1.0
-```
-
-The `release` workflow publishes nothing unless `CHANGELOG.md` has a section of the version, each manifest that carries a version is at it, and every package builds.
-
-## Reporting a vulnerability
-
-Report a vulnerability privately through the repository's security advisories, not in an issue. Once a release fixes it, the maintainers publish it in:
-
-- Halogen's [plugin directory](https://github.com/halogenhq/plugins), through a pull request that adds it to `advisories.toml`, or an issue. `halogen:doctor --advisories` then warns the applications on an affected version.
-- The database that the language's tools read: [RustSec's](https://github.com/rustsec/advisory-db) for a crate, once it meets [the lower bounds of use](https://github.com/rustsec/advisory-db/blob/main/CONTRIBUTING.md), and [Go's](https://go.dev/doc/security/vuln/) for a module, through an [issue](https://github.com/golang/vulndb/issues/new/choose).
+Ask in [Discussions](https://github.com/halogenhq/halogen/discussions), or report a vulnerability [privately](SECURITY.md).
 
 ## License
 
-Licensed under the [MIT license](LICENSE).
+[MIT](LICENSE)
