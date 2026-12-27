@@ -1,0 +1,45 @@
+{
+    "name": "halogen/example",
+    "description": "The Example plugin of Halogen panels.",
+    "license": "MIT",
+    "type": "library",
+    "keywords": ["laravel", "halogen", "halogen-plugin"],
+    "support": {
+        "source": "https://github.com/halogenhq/plugin-template"
+    },
+    "require": {
+        "php": "^8.4",
+        "halogen/halogen": "^0.8.0"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.16",
+        "laravel/pint": "^1.33",
+        "opis/json-schema": "^2.6.3",
+        "orchestra/testbench": "^11.4",
+        "phpstan/extension-installer": "^1.4.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Halogen\\Example\\": "php/src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Halogen\\Example\\Tests\\": "php/tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Halogen\\Example\\ExampleServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "phpstan/extension-installer": true
+        },
+        "sort-packages": true,
+        "vendor-dir": "php/vendor"
+    }
+}

@@ -4,7 +4,7 @@ The example plugin of [Halogen](https://halogenhq.dev), as `make:halogen-plugin`
 
 ## Install
 
-You need Halogen 0.6 on Laravel 0.5.
+You need Halogen 0.8 on Laravel 0.7.
 
 ```shell
 go get github.com/halogenhq/halogen-example/go
@@ -31,7 +31,7 @@ The example has no options. A plugin of yours adds each one as a field of `Confi
 
 | halogen | halogen-example |
 |---|---|
-| 0.6 | 0.1 |
+| 0.8 | 0.1 |
 
 ## Help
 
